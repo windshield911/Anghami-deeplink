@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open in Anghami</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #121212;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+    a {
+      display: inline-block;
+      padding: 15px 25px;
+      font-size: 1.2rem;
+      color: #fff;
+      background: #6c1d8e; /* Anghami purple */
+      border-radius: 12px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    a:hover {
+      background: #8c2fb3;
+    }
+    p {
+      margin-top: 15px;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <h1>Listen on Anghami 🎵</h1>
+  
+  <!-- Button that works in Instagram -->
+  <a href="anghami://song/1223760960">Open in Anghami</a>
+
+  <p>If the app doesn’t open, <br> 
+     <a href="https://play.anghami.com/song/1223760960?_branch_match_id=1437129791379931078&utm_source=iOS&utm_campaign=User%20Sharing&utm_medium=User%20Sharing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXzy9IzdNLzEvPSMzN1EvOz9XPzQjxjMxItzAPS7KvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAEdhiSPgAAAA%3D%3D" style="color:#1db954; text-decoration:underline;">
+        tap here
+     </a> to view in browser.
+  </p>
+
+  <script>
+    // Auto-attempt to open Anghami (blocked in IG, works in real browsers)
+    setTimeout(function() {
+      window.location.href = "https://play.anghami.com/song/1223760960";
+    }, 1500);
+    window.location.href = "anghami://song/1223760960";
+  </script>
+</body>
+</html>
